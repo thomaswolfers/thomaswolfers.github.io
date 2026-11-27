@@ -13,7 +13,7 @@ permalink: /llms.txt
 - Leads: Laboratory for Mental Health Mapping (MHM Lab), https://mhm-lab.github.io
 - Education: PhD in neuroscience, Donders Institute, Radboud University (Netherlands)
 - Previous research positions: Netherlands, Norway, and the United Kingdom
-- Research areas: NeuroAI, Mental Health Mapping, brain health, mental and neurological health across the lifespan, mental and neurological disorders, mental health, psychiatry, machine learning, neuroimaging, normative modeling, heterogeneity of mental disorders
+- Research areas: NeuroAI, Mental Health Mapping, brain health, mental and neurological health across the lifespan, mental and neurological disorders, mental health, psychiatry, machine learning, neuroimaging, normative modeling, heterogeneity of mental disorders, brain age, brain dynamics, EEG and MRI, deep learning, explainable AI, unsupervised anomaly detection, generative and foundation models, large language models in mental health, schizophrenia, bipolar disorder, ADHD, psychosis, depression, dementia and Alzheimer's disease, philosophy of psychiatry
 - ORCID: https://orcid.org/0000-0002-7693-0621
 - Other affiliations: German Center for Mental Health (DZPG); Department of Psychiatry, University of Tübingen; ELLIS Unit Jena
 - Location: Jena, Thuringia, Germany
