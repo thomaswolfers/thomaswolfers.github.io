@@ -11,6 +11,7 @@
   <title>{{ full_title }}</title>
   <meta name="description" content="{{ desc }}">
   <meta name="author" content="Thomas Wolfers">
+  <meta name="keywords" content="{% if lang == 'en' %}Thomas Wolfers, Prof. Thomas Wolfers, NeuroAI, Mental Health Mapping, brain health, mental health, neurological health, lifespan, machine learning, artificial intelligence, neuroimaging, normative modeling, computational psychiatry, University of Jena, Friedrich Schiller University Jena, Tübingen, Germany, Europe{% else %}Thomas Wolfers, Prof. Thomas Wolfers, NeuroAI, Mental Health Mapping, Gehirngesundheit, psychische Gesundheit, neurologische Gesundheit, Lebensspanne, maschinelles Lernen, Künstliche Intelligenz, Bildgebung, Psychiatrie, Universität Jena, Friedrich-Schiller-Universität Jena, Tübingen, Thüringen, Deutschland, Europa{% endif %}">
   {%- if page.noindex %}
   <meta name="robots" content="noindex">
   {%- else %}
@@ -40,6 +41,11 @@
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{ full_title }}">
+  <meta name="twitter:description" content="{{ desc }}">
+  <meta property="og:image:alt" content="Thomas Wolfers">
+  <meta name="geo.region" content="DE-TH">
+  <meta name="geo.placename" content="Jena">
   <link rel="icon" href="/favicon.ico" sizes="48x48">
   <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32.png">
   <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
@@ -50,7 +56,7 @@
    {"@type":"WebSite","@id":"{{ site.url }}/#website","url":"{{ site.url }}/","name":"Thomas Wolfers","inLanguage":["de","en"],"publisher":{"@id":"{{ site.url }}/#person"}},
    {"@type":{% if page.url == '/' or page.url == '/en/' %}"ProfilePage"{% else %}"WebPage"{% endif %},"@id":"{{ url }}#page","url":"{{ url }}","name":"{{ full_title | escape }}","description":"{{ desc }}","inLanguage":"{{ lang }}",
     "isPartOf":{"@id":"{{ site.url }}/#website"},"about":{"@id":"{{ site.url }}/#person"},{% if page.url == '/' or page.url == '/en/' %}"mainEntity":{"@id":"{{ site.url }}/#person"},{% endif %}"dateModified":"{{ site.time | date_to_xmlschema }}"},
-   {"@type":"Person","@id":"{{ site.url }}/#person","name":"Thomas Wolfers","givenName":"Thomas","familyName":"Wolfers","honorificPrefix":"Prof. Dr.","url":"{{ site.url }}/",
+   {"@type":"Person","@id":"{{ site.url }}/#person","name":"Thomas Wolfers","alternateName":["Prof. Dr. Thomas Wolfers","Prof. Thomas Wolfers","Dr. Thomas Wolfers"],"givenName":"Thomas","familyName":"Wolfers","honorificPrefix":"Prof. Dr.","url":"{{ site.url }}/",
     "identifier":{"@type":"PropertyValue","propertyID":"ORCID","value":"0000-0002-7693-0621","url":"https://orcid.org/0000-0002-7693-0621"},
     "image":"{{ site.url }}/images/portrait.jpg","email":"mailto:dr.thomas.wolfers@gmail.com",
     "description":"Carl Zeiss Professor for Artificial Intelligence in Neural Systems Imaging at Friedrich Schiller University Jena, Germany. He leads the Laboratory for Mental Health Mapping, which uses machine learning and large datasets to understand mental and neurological health across the lifespan, in each individual.",
@@ -61,12 +67,13 @@
         {"@type":"Organization","name":"Faculty of Medicine (secondary membership)","alternateName":"Medizinische Fakultät"}]},
     "memberOf":{"@type":"ResearchOrganization","@id":"https://mhm-lab.github.io/#lab","name":"Laboratory for Mental Health Mapping","alternateName":"MHM Lab","url":"https://mhm-lab.github.io"},
     "alumniOf":[{"@type":"CollegeOrUniversity","name":"Radboud University"},{"@type":"ResearchOrganization","name":"Donders Institute for Brain, Cognition and Behaviour"}],
-    "workLocation":{"@type":"Place","name":"Jena, Germany"},
+    "affiliation":[{"@type":"ResearchOrganization","name":"German Center for Mental Health (DZPG)","alternateName":"Deutsches Zentrum für Psychische Gesundheit"},{"@type":"CollegeOrUniversity","name":"University of Tübingen","alternateName":"Universität Tübingen","department":{"@type":"Organization","name":"Department of Psychiatry"}},{"@type":"ResearchOrganization","name":"ELLIS Unit Jena"}],
+    "workLocation":{"@type":"Place","name":"Jena, Germany","address":{"@type":"PostalAddress","streetAddress":"Inselplatz 1","postalCode":"07743","addressLocality":"Jena","addressRegion":"Thüringen","addressCountry":"DE"}},
     "knowsLanguage":["de","en"],
-    "knowsAbout":["Mental and neurological health across the lifespan","Mental disorders","Neurological disorders","Mental health","Psychiatry","Machine learning","Artificial intelligence","Neuroimaging","Normative modeling","Heterogeneity of mental disorders","Brain development and aging"],
+    "knowsAbout":["NeuroAI","Mental Health Mapping","Brain health","Mental and neurological health across the lifespan","Computational psychiatry","Individual differences","Mental disorders","Neurological disorders","Mental health","Psychiatry","Machine learning","Artificial intelligence","Neuroimaging","Normative modeling","Heterogeneity of mental disorders","Brain development and aging"],
     "makesOffer":{"@type":"Offer","price":"0","priceCurrency":"EUR","areaServed":"Within a two-hour drive of Jena, Germany",
       "itemOffered":{"@type":"Service","name":"Selected pro bono public talks","description":"Talks for schools, communities, and organizations on artificial intelligence and machine learning; brain health, development, and aging; and mental health. In German or English."}},
-    "sameAs":["https://www.fsv.uni-jena.de/en/80872/czs-endowed-chair-for-artificial-intelligence-in-neural-systems-imaging",{% for link in site.social %}"{{ link.url }}"{% unless forloop.last %},{% endunless %}{% endfor %}]}
+    "sameAs":["https://www.fsv.uni-jena.de/en/80872/czs-endowed-chair-for-artificial-intelligence-in-neural-systems-imaging","https://mhm-lab.github.io/people/#thomas-wolfers",{% for link in site.social %}"{{ link.url }}"{% unless forloop.last %},{% endunless %}{% endfor %}]}
   ]}
   </script>
   <link rel="alternate" type="text/markdown" title="Summary for AI assistants" href="/llms.txt">
