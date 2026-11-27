@@ -103,7 +103,7 @@
   </p>
   <p>
     © {{ site.time | date: '%Y' }} Thomas Wolfers ·
-    <a href="/impressum/">Impressum</a> · <a href="/privacy_policy/">{% if lang == 'en' %}Privacy Policy{% else %}Datenschutz{% endif %}</a>
+    {% if lang == 'en' %}<a href="/en/impressum/">Impressum</a> · <a href="/en/privacy_policy/">Privacy Policy</a>{% else %}<a href="/impressum/">Impressum</a> · <a href="/privacy_policy/">Datenschutz</a>{% endif %}
   </p>
 </footer>
 

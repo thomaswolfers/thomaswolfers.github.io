@@ -32,7 +32,7 @@ Alongside his research, Thomas Wolfers gives selected pro bono talks for schools
 
 - [Homepage (English)]({{ site.url }}/en/): introduction, research themes, and public talks
 - [Startseite (Deutsch)]({{ site.url }}/): Einführung, Forschungsthemen und Vorträge
-- [Impressum]({{ site.url }}/impressum/)
+- [Impressum (Deutsch)]({{ site.url }}/impressum/), [Impressum (English)]({{ site.url }}/en/impressum/)
 
 ## Elsewhere
 
